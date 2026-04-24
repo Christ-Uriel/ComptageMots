@@ -1,0 +1,4 @@
+Hello world!
+Ceci est un un exercice de comptage de mots
+fait en java
+
